@@ -91,16 +91,11 @@ An AI-powered chatbot built with Java and Spring Boot on the backend and React o
 ## 🏆 Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=yashpranay001&theme=nord&no-frame=true&no-bg=true&column=7" alt="Trophies"/>
+
 </div>
 
-## 📈 Contribution Graph
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashpranay001&theme=nord&hide_border=true&color=7dd3fc&line=7dd3fc&point=ffffff" alt="Contribution Graph"/>
-</div>
 
-<br/>
 
 ## 🔗 Connect With Me
 
